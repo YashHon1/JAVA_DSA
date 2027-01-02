@@ -12,7 +12,8 @@ public class bubble_sort_function {
     }
 
     public static void main(String[] args) {
-        int[] arr = {64, 34, 25, 12, 22, 11, 90};
+        int[] arr = {64, 34, 25, 12, 22, 11, 90}; // Example array to be sorted
+
         int n = arr.length;
         bubble_sort(arr, n);
 
